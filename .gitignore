@@ -26,7 +26,6 @@ data/processed/**
 runs/**
 !runs/.gitkeep
 artifacts/local/**
-*.pt
 *.pth
 *.ckpt
 *.h5
